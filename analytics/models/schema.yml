@@ -48,3 +48,18 @@ models:
         description: The location of the job postings.
       - name: postings
         description: The count of job postings for the given location.
+  - name: monthly_summary
+    description: Monthly job-posting totals and work-from-home posting counts and share.
+    config:
+      persist_docs:
+        relation: true
+        columns: true 
+    columns:
+      - name: month
+        description: The month for which the posting totals and remote share are calculated.
+      - name: total_postings
+        description: The total number of job postings for the month.
+      - name: remote_postings
+        description: The number of job postings marked as work from home for the month.
+      - name: pct_remote
+        description: The percentage of the month's job postings marked as work from home.
