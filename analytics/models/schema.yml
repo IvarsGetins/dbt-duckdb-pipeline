@@ -1,0 +1,50 @@
+models:
+  - name: job_postings
+    description: The job postings data, cleaned and transformed for analysis.
+    config:
+      persist_docs:
+        relation: true
+        columns: true 
+    columns:
+      - name: job_id
+        description: The unique identifier for the job posting.
+      - name: job_title
+        description: The title of the job posting.
+      - name: company_name
+        description: The name of the company offering the job.
+      - name: job_location
+        description: The location of the job posting.
+      - name: job_via
+        description: The platform or source through which the job posting was found.
+      - name: job_schedule_type
+        description: The schedule or employment type specified for the job.
+      - name: job_work_from_home
+        description: Whether the job posting indicates that the role can be done from home.
+      - name: search_date
+        description: The date the job posting was scraped.
+      - name: search_term
+        description: The search term used to find the job posting.
+  - name: jobs_per_month
+    description: The number of job postings per month, grouped by search term.
+    config:
+      persist_docs:
+        relation: true
+        columns: true 
+    columns:
+      - name: month
+        description: The month for which the job postings are counted.
+      - name: role
+        description: The search term used to find the job postings.
+      - name: postings
+        description: The count of job postings for the given month and role.
+  - name: top_locations
+    description: The top 10 locations with the highest number of job postings.
+    config:
+      persist_docs:
+        relation: true
+        columns: true 
+    columns:
+      - name: job_location
+        description: The location of the job postings.
+      - name: postings
+        description: The count of job postings for the given location.
