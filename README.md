@@ -2,7 +2,7 @@
 
 A training project for learning [dbt](https://www.getdbt.com/) using [DuckDB](https://duckdb.org/) as the data warehouse.
 
-Created by **Ivars Getins**.
+Created by **Ivars Getins**, based on the original course by **Luke Barousse**.
 
 ## Overview
 

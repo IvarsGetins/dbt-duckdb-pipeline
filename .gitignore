@@ -15,3 +15,6 @@ wheels/
 data/
 *.duckdb
 logs/
+
+# Local CI user configuration
+/ci/.user.yml
