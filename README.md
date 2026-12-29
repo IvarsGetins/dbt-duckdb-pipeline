@@ -20,7 +20,6 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 | **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://ivarsgetins.github.io/dbt-duckdb-pipeline/) |
 | **Public CI** | build + test + publish on every push | [Actions workflow](https://github.com/IvarsGetins/dbt-duckdb-pipeline/actions/workflows/dbt_build.yml) |
 | **Environments** | local `dev` vs CI `prod` targets | [`ci/profiles.yml`](ci/profiles.yml) |
-| **Published warehouse** | one `ATTACH`, queryable by anyone | [Query it](#query-the-published-warehouse) |
 
 ---
 
